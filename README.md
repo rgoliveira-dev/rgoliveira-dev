@@ -21,7 +21,7 @@ Documento as decisões e o que quebrou em cada repositório, na seção *Decisõ
 ## Momento atual
 
 - **Formação:** Engenharia de Software na FIAP, desde agosto de 2026.
-- **Base já construída:** uma API REST com FastAPI, Pydantic e SQLite; scripts de automação e integração de APIs em Python; um protótipo web em grupo publicado no GitHub Pages.
+- **Base já construída:** uma API REST com FastAPI, Pydantic e SQLite; scripts de automação e integração de APIs em Python; dois sites em grupo publicados no GitHub Pages (AgroTech e AquaAlert).
 - **Próximo ciclo de estudo:** testes automatizados, PostgreSQL, Docker, autenticação e deploy; em seguida, integração com LLMs e RAG em back-end Python.
 - **Problemas que me interessam:** automação de rotinas de pequenas empresas, organização de dados financeiros, ferramentas de estudo e serviços de utilidade pública.
 
@@ -68,6 +68,15 @@ Documento as decisões e o que quebrou em cada repositório, na seção *Decisõ
 **Tecnologias.** HTML, CSS e JavaScript puro, sem bibliotecas, com recursos de acessibilidade (teclado, alto contraste, leitura do alerta em voz alta).<br>
 **Minha contribuição.** Líder técnico do grupo CoreForge (5 integrantes), responsável pelo simulador do app e pela integração das páginas.<br>
 **Links.** [Repositório](https://github.com/rgoliveira-dev/aquaalert) · [Site publicado](https://rgoliveira-dev.github.io/aquaalert/) · [Vídeo pitch](https://www.youtube.com/watch?v=-1qhXfkg5fI)
+
+### [AgroTech](https://github.com/rgoliveira-dev/agrotech)
+`Acadêmico em grupo` `FIAP · Projeto integrador` `Sprints 1 a 3 com nota máxima`
+
+**Problema.** O pequeno e o médio produtor irrigam por estimativa, sem saber como está o solo naquele momento, e as soluções de monitoramento esbarram em custo, complexidade e conhecimento técnico.<br>
+**Solução.** Site do sistema que mede a tensão da água no solo e recomenda quando irrigar, com painel do produtor, fluxograma interativo da solução, calculadora de irrigação pelo método da FAO 56 (quanto irrigar e por quanto tempo) e Fale Conosco com validação completa em JavaScript.<br>
+**Tecnologias.** HTML, Tailwind CSS 4, JavaScript puro, npm e deploy automático no GitHub Pages com GitHub Actions.<br>
+**Minha contribuição.** Coordenação técnica do grupo de 5 integrantes: repositório, revisão, build, integração das páginas, deploy e entrega das quatro sprints.<br>
+**Links.** [Repositório](https://github.com/rgoliveira-dev/agrotech) · [Site publicado](https://rgoliveira-dev.github.io/agrotech/) · [Pitch Vídeo](https://www.youtube.com/watch?v=GWJRU9CrTBA)
 
 ### [API Relatório de Investimentos](https://github.com/rgoliveira-dev/api-relatorio-investimentos)
 `Projeto de estudo` `Individual`

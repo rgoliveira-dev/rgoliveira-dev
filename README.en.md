@@ -21,7 +21,7 @@ Every repository documents my decisions and what broke along the way, in a *Deci
 ## Where I am now
 
 - **Education:** Software Engineering at FIAP (São Paulo, online), since August 2026.
-- **Built so far:** a REST API with FastAPI, Pydantic and SQLite; Python automation and API integration scripts; a group web prototype published on GitHub Pages.
+- **Built so far:** a REST API with FastAPI, Pydantic and SQLite; Python automation and API integration scripts; two group websites published on GitHub Pages (AgroTech and AquaAlert).
 - **Next study cycle:** automated tests, PostgreSQL, Docker, authentication and deployment; then LLM integration and RAG in Python back-ends.
 - **Problems I care about:** automating small-business routines, organizing financial data, study tools and public-safety services.
 
@@ -68,6 +68,15 @@ Every repository documents my decisions and what broke along the way, in a *Deci
 **Stack.** Plain HTML, CSS and JavaScript, no libraries, with accessibility features (keyboard navigation, high contrast, alert read aloud).<br>
 **My role.** Technical lead of the CoreForge team (5 members), responsible for the app simulator and for integrating the pages.<br>
 **Links.** [Repository](https://github.com/rgoliveira-dev/aquaalert) · [Live site](https://rgoliveira-dev.github.io/aquaalert/) · [Pitch video](https://www.youtube.com/watch?v=-1qhXfkg5fI)
+
+### [AgroTech](https://github.com/rgoliveira-dev/agrotech)
+`Group, academic` `FIAP integrated project` `Sprints 1 to 3 with top grade`
+
+**Problem.** Small and mid-sized farmers irrigate by guesswork, without knowing the current soil condition, and monitoring tools are held back by cost, complexity and the technical knowledge they require.<br>
+**Solution.** Website for a system that measures soil water tension and recommends when to irrigate, with a farmer dashboard, an interactive solution flowchart, an irrigation calculator based on FAO 56 (how much water and for how long) and a contact form fully validated in JavaScript.<br>
+**Stack.** HTML, Tailwind CSS 4, plain JavaScript, npm and automatic deployment to GitHub Pages with GitHub Actions.<br>
+**My role.** Technical coordinator of the 5-member team: repository, reviews, build, page integration, deployment and delivery of all four sprints.<br>
+**Links.** [Repository](https://github.com/rgoliveira-dev/agrotech) · [Live site](https://rgoliveira-dev.github.io/agrotech/) · [Pitch video](https://www.youtube.com/watch?v=GWJRU9CrTBA)
 
 ### [Investment Report API](https://github.com/rgoliveira-dev/api-relatorio-investimentos)
 `Study project` `Individual`
