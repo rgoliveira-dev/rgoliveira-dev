@@ -125,13 +125,13 @@ Documento as decisões e o que quebrou em cada repositório, na seção *Decisõ
 Repositórios públicos atualizados mais recentemente. Um workflow deste repositório refaz a lista toda semana; o gráfico de contribuições do GitHub aparece mais abaixo nesta página.
 
 <!-- ATIVIDADE:INICIO -->
+- [`rgoliveira-dev.github.io`](https://github.com/rgoliveira-dev/rgoliveira-dev.github.io) · HTML · atualizado em 7 dez 2026
+- [`agrotech`](https://github.com/rgoliveira-dev/agrotech) · CSS · atualizado em 7 dez 2026
 - [`coletor-pdfs-notebooklm`](https://github.com/rgoliveira-dev/coletor-pdfs-notebooklm) · JavaScript · atualizado em 2 dez 2026
-- [`rgoliveira-dev.github.io`](https://github.com/rgoliveira-dev/rgoliveira-dev.github.io) · HTML · atualizado em 2 dez 2026
 - [`agenda-contatos-cli`](https://github.com/rgoliveira-dev/agenda-contatos-cli) · Python · atualizado em 2 dez 2026
 - [`StudyRound`](https://github.com/rgoliveira-dev/StudyRound) · TypeScript · atualizado em 2 dez 2026
-- [`aquaalert`](https://github.com/rgoliveira-dev/aquaalert) · JavaScript · atualizado em 2 dez 2026
 
-<sub>Lista gerada pela API pública do GitHub em 2 dez 2026.</sub>
+<sub>Lista gerada pela API pública do GitHub em 7 dez 2026.</sub>
 <!-- ATIVIDADE:FIM -->
 
 ## Contato

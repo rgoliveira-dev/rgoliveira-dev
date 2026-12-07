@@ -125,13 +125,13 @@ Every repository documents my decisions and what broke along the way, in a *Deci
 Most recently updated public repositories. A workflow in this repository refreshes the list every week; GitHub's contribution graph is further down this page.
 
 <!-- ATIVIDADE:INICIO -->
+- [`rgoliveira-dev.github.io`](https://github.com/rgoliveira-dev/rgoliveira-dev.github.io) · HTML · updated Dec 7, 2026
+- [`agrotech`](https://github.com/rgoliveira-dev/agrotech) · CSS · updated Dec 7, 2026
 - [`coletor-pdfs-notebooklm`](https://github.com/rgoliveira-dev/coletor-pdfs-notebooklm) · JavaScript · updated Dec 2, 2026
-- [`rgoliveira-dev.github.io`](https://github.com/rgoliveira-dev/rgoliveira-dev.github.io) · HTML · updated Dec 2, 2026
 - [`agenda-contatos-cli`](https://github.com/rgoliveira-dev/agenda-contatos-cli) · Python · updated Dec 2, 2026
 - [`StudyRound`](https://github.com/rgoliveira-dev/StudyRound) · TypeScript · updated Dec 2, 2026
-- [`aquaalert`](https://github.com/rgoliveira-dev/aquaalert) · JavaScript · updated Dec 2, 2026
 
-<sub>Generated from the public GitHub API on Dec 2, 2026.</sub>
+<sub>Generated from the public GitHub API on Dec 7, 2026.</sub>
 <!-- ATIVIDADE:FIM -->
 
 ## Contact
