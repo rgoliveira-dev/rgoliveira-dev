@@ -84,7 +84,7 @@ Documento as decisões e o que quebrou em cada repositório, na seção *Decisõ
 **Problema.** Acompanhar uma carteira exige registrar cada aplicação e consolidar o resultado por tipo de ativo.<br>
 **Solução.** API REST com CRUD de investimentos e a rota `/relatorio`, que agrega por tipo de ativo e calcula lucro e retorno da carteira. Os dados ficam em SQLite e sobrevivem a reinícios.<br>
 **Tecnologias.** Python, FastAPI, Pydantic, SQLite.<br>
-**Minha contribuição.** Desenvolvimento completo; o repositório documenta endpoints, arquitetura e decisões. Ainda sem testes automatizados e sem deploy.<br>
+**Minha contribuição.** Desenvolvimento completo; o repositório documenta endpoints, arquitetura e decisões. Tem 16 testes automatizados com pytest, que rodam no GitHub Actions a cada push. Ainda sem deploy.<br>
 **Links.** [Repositório](https://github.com/rgoliveira-dev/api-relatorio-investimentos)
 
 ### [StudyRound](https://github.com/rgoliveira-dev/StudyRound)

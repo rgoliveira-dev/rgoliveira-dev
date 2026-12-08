@@ -84,7 +84,7 @@ Every repository documents my decisions and what broke along the way, in a *Deci
 **Problem.** Tracking a portfolio means recording each position and consolidating results by asset type.<br>
 **Solution.** REST API with CRUD for investments and a `/relatorio` endpoint that aggregates by asset type and computes portfolio profit and return. Data is stored in SQLite.<br>
 **Stack.** Python, FastAPI, Pydantic, SQLite.<br>
-**My role.** Built it end to end; the repository documents endpoints, architecture and decisions. No automated tests or deployment yet.<br>
+**My role.** Built it end to end; the repository documents endpoints, architecture and decisions. It has 16 automated tests with pytest, run by GitHub Actions on every push. Not deployed yet.<br>
 **Links.** [Repository](https://github.com/rgoliveira-dev/api-relatorio-investimentos)
 
 ### [StudyRound](https://github.com/rgoliveira-dev/StudyRound)
