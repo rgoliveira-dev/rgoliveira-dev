@@ -42,7 +42,7 @@ Every repository documents my decisions and what broke along the way, in a *Deci
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/github-dark.svg"><img src="assets/stack/github-light.svg" alt="GitHub Pages" width="84" height="72"></picture>
 </p>
 
-<sub>Python · FastAPI · Pydantic · SQLite and SQL · HTML · CSS · JavaScript · Git · GitHub Pages</sub>
+<sub>Python · FastAPI · Pydantic · SQLite and SQL · HTML · CSS · JavaScript · Playwright · Git · GitHub Pages</sub>
 
 **Learning**<br>
 <sub>Present in my ongoing projects. I am still learning them.</sub>
@@ -54,7 +54,7 @@ Every repository documents my decisions and what broke along the way, in a *Deci
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/googlegemini-dark.svg"><img src="assets/stack/googlegemini-light.svg" alt="Gemini API" width="84" height="72"></picture>
 </p>
 
-<sub>TypeScript · React · Node.js · Gemini API · Playwright</sub>
+<sub>TypeScript · React · Node.js · Gemini API</sub>
 
 **Next** · PostgreSQL, Docker, pytest, authentication and deployment.
 
@@ -70,12 +70,12 @@ Every repository documents my decisions and what broke along the way, in a *Deci
 **Links.** [Repository](https://github.com/rgoliveira-dev/aquaalert) · [Live site](https://rgoliveira-dev.github.io/aquaalert/) · [Pitch video](https://www.youtube.com/watch?v=-1qhXfkg5fI)
 
 ### [AgroTech](https://github.com/rgoliveira-dev/agrotech)
-`Group, academic` `FIAP integrated project` `Sprints 1 to 3 with top grade`
+`Group, academic` `FIAP integrated project` `Sprints 1 to 3 with top grade` `Sprint 4 delivered on Dec 7, 2026`
 
 **Problem.** Small and mid-sized farmers irrigate by guesswork, without knowing the current soil condition, and monitoring tools are held back by cost, complexity and the technical knowledge they require.<br>
 **Solution.** Website for a system that measures soil water tension and recommends when to irrigate, with a farmer dashboard, an interactive solution flowchart, an irrigation calculator based on FAO 56 (how much water and for how long) and a contact form fully validated in JavaScript.<br>
 **Stack.** HTML, Tailwind CSS 4, plain JavaScript, npm and automatic deployment to GitHub Pages with GitHub Actions.<br>
-**My role.** Technical coordinator of the 5-member team: repository, reviews, build, page integration, deployment and delivery of all four sprints.<br>
+**My role.** Technical coordinator of the 5-member team: repository, reviews, build, page integration, deployment and delivery of all four sprints. Sprint 4 was delivered on Dec 7, 2026, one day before the Dec 8 deadline.<br>
 **Links.** [Repository](https://github.com/rgoliveira-dev/agrotech) · [Live site](https://rgoliveira-dev.github.io/agrotech/) · [Pitch video](https://www.youtube.com/watch?v=GWJRU9CrTBA)
 
 ### [Investment Report API](https://github.com/rgoliveira-dev/api-relatorio-investimentos)

@@ -42,7 +42,7 @@ Documento as decisões e o que quebrou em cada repositório, na seção *Decisõ
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/github-dark.svg"><img src="assets/stack/github-light.svg" alt="GitHub Pages" width="84" height="72"></picture>
 </p>
 
-<sub>Python · FastAPI · Pydantic · SQLite e SQL · HTML · CSS · JavaScript · Git · GitHub Pages</sub>
+<sub>Python · FastAPI · Pydantic · SQLite e SQL · HTML · CSS · JavaScript · Playwright · Git · GitHub Pages</sub>
 
 **Em aprendizado**<br>
 <sub>Presentes em projetos meus em andamento. Ainda estou aprendendo e não as considero dominadas.</sub>
@@ -54,7 +54,7 @@ Documento as decisões e o que quebrou em cada repositório, na seção *Decisõ
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/googlegemini-dark.svg"><img src="assets/stack/googlegemini-light.svg" alt="Gemini API" width="84" height="72"></picture>
 </p>
 
-<sub>TypeScript · React · Node.js · Gemini API · Playwright</sub>
+<sub>TypeScript · React · Node.js · Gemini API</sub>
 
 **Próximos estudos** · PostgreSQL, Docker, testes com pytest, autenticação e deploy.
 
@@ -70,12 +70,12 @@ Documento as decisões e o que quebrou em cada repositório, na seção *Decisõ
 **Links.** [Repositório](https://github.com/rgoliveira-dev/aquaalert) · [Site publicado](https://rgoliveira-dev.github.io/aquaalert/) · [Vídeo pitch](https://www.youtube.com/watch?v=-1qhXfkg5fI)
 
 ### [AgroTech](https://github.com/rgoliveira-dev/agrotech)
-`Acadêmico em grupo` `FIAP · Projeto integrador` `Sprints 1 a 3 com nota máxima`
+`Acadêmico em grupo` `FIAP · Projeto integrador` `Sprints 1 a 3 com nota máxima` `Sprint 4 entregue em 07/12/2026`
 
 **Problema.** O pequeno e o médio produtor irrigam por estimativa, sem saber como está o solo naquele momento, e as soluções de monitoramento esbarram em custo, complexidade e conhecimento técnico.<br>
 **Solução.** Site do sistema que mede a tensão da água no solo e recomenda quando irrigar, com painel do produtor, fluxograma interativo da solução, calculadora de irrigação pelo método da FAO 56 (quanto irrigar e por quanto tempo) e Fale Conosco com validação completa em JavaScript.<br>
 **Tecnologias.** HTML, Tailwind CSS 4, JavaScript puro, npm e deploy automático no GitHub Pages com GitHub Actions.<br>
-**Minha contribuição.** Coordenação técnica do grupo de 5 integrantes: repositório, revisão, build, integração das páginas, deploy e entrega das quatro sprints.<br>
+**Minha contribuição.** Coordenação técnica do grupo de 5 integrantes: repositório, revisão, build, integração das páginas, deploy e entrega das quatro sprints. A Sprint 4 foi entregue em 07/12/2026, um dia antes do prazo de 08/12/2026.<br>
 **Links.** [Repositório](https://github.com/rgoliveira-dev/agrotech) · [Site publicado](https://rgoliveira-dev.github.io/agrotech/) · [Pitch Vídeo](https://www.youtube.com/watch?v=GWJRU9CrTBA)
 
 ### [API Relatório de Investimentos](https://github.com/rgoliveira-dev/api-relatorio-investimentos)
